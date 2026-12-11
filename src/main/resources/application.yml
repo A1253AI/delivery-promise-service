@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: delivery-promise-service
+  kafka:
+    # Overridden at startup with the embedded broker's address when delivery.kafka.embedded.enabled=true.
+    bootstrap-servers: localhost:9092
+    producer:
+      acks: all
+      properties:
+        # Don't hang a shopper request for 60s if the broker is unreachable.
+        max.block.ms: 2000
+        linger.ms: 5
+    consumer:
+      auto-offset-reset: earliest
+  mvc:
+    problemdetails:
+      enabled: true
+
+delivery:
+  kafka:
+    topic: delivery-promise-shown
+    partitions: 3
+    embedded:
+      enabled: true
+      port: 9092
+  promise:
+    same-day-radius-miles: 50
+
+logging:
+  level:
+    kafka: WARN
+    org.apache.kafka: WARN
+    state.change.logger: WARN
+    org.springframework.kafka: WARN

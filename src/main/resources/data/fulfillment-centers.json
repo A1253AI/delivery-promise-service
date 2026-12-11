@@ -1,0 +1,7 @@
+[
+  {"fcId": "DFW1", "name": "Dallas-Fort Worth FC", "zip": "75261", "lat": 32.8998, "lon": -97.0403,  "timezone": "America/Chicago",     "sameDayCutoff": "12:00", "standardCutoff": "17:00", "processingDays": 0, "active": true},
+  {"fcId": "HOU1", "name": "Houston FC",           "zip": "77032", "lat": 29.9400, "lon": -95.3400,  "timezone": "America/Chicago",     "sameDayCutoff": "11:00", "standardCutoff": "16:00", "processingDays": 0, "active": true},
+  {"fcId": "EWR1", "name": "Newark FC",            "zip": "07114", "lat": 40.6895, "lon": -74.1745,  "timezone": "America/New_York",    "sameDayCutoff": "12:00", "standardCutoff": "18:00", "processingDays": 0, "active": true},
+  {"fcId": "ORD1", "name": "Chicago FC",           "zip": "60638", "lat": 41.7868, "lon": -87.7522,  "timezone": "America/Chicago",     "sameDayCutoff": "12:00", "standardCutoff": "17:00", "processingDays": 0, "active": true},
+  {"fcId": "LAX1", "name": "Los Angeles FC",       "zip": "90058", "lat": 34.0000, "lon": -118.2200, "timezone": "America/Los_Angeles", "sameDayCutoff": "11:00", "standardCutoff": "16:00", "processingDays": 1, "active": true}
+]

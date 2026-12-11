@@ -1,0 +1,11 @@
+[
+  {"carrierId": "METRODASH",  "name": "MetroDash Courier (same-day)",
+   "workingDays": ["MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY","SATURDAY","SUNDAY"],
+   "holidays": ["2026-12-25", "2027-01-01"]},
+  {"carrierId": "PARCELX",    "name": "ParcelX",
+   "workingDays": ["MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY","SATURDAY"],
+   "holidays": ["2026-11-26", "2026-12-25", "2027-01-01"]},
+  {"carrierId": "GROUNDLINE", "name": "GroundLine Economy",
+   "workingDays": ["MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY"],
+   "holidays": ["2026-11-26", "2026-12-25", "2027-01-01"]}
+]

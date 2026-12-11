@@ -1,0 +1,8 @@
+[
+  {"itemId": "I-100", "title": "55-inch 4K TV",            "eligible": true,  "allowedServiceLevels": ["STANDARD"],             "restrictedStates": [],     "notes": ["OVERSIZED: no same-day courier"]},
+  {"itemId": "I-200", "title": "Wireless Headphones",      "eligible": true,  "allowedServiceLevels": ["SAME_DAY", "STANDARD"], "restrictedStates": [],     "notes": []},
+  {"itemId": "I-300", "title": "Breakfast Cereal 18oz",    "eligible": true,  "allowedServiceLevels": ["SAME_DAY", "STANDARD"], "restrictedStates": [],     "notes": []},
+  {"itemId": "I-400", "title": "Lithium Power Bank 20Ah",  "eligible": true,  "allowedServiceLevels": ["STANDARD"],             "restrictedStates": [],     "notes": ["HAZMAT: ground shipping only"]},
+  {"itemId": "I-500", "title": "Aerosol Spray Paint 6-pk", "eligible": true,  "allowedServiceLevels": ["STANDARD"],             "restrictedStates": ["CA"], "notes": ["AEROSOL"]},
+  {"itemId": "I-600", "title": "Classic 2-Slice Toaster",  "eligible": false, "allowedServiceLevels": [],                       "restrictedStates": [],     "notes": ["DISCONTINUED"]}
+]

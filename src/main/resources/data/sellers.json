@@ -1,0 +1,5 @@
+[
+  {"sellerId": "SUPERMART", "name": "Supermart",       "firstParty": true,  "fcIds": []},
+  {"sellerId": "S-1001",    "name": "Gadget Hub",      "firstParty": false, "fcIds": ["DFW1", "EWR1"]},
+  {"sellerId": "S-2002",    "name": "West Coast Home", "firstParty": false, "fcIds": ["LAX1"]}
+]

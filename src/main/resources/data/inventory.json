@@ -1,0 +1,28 @@
+[
+  {"itemId": "I-100", "sellerId": "SUPERMART", "fcId": "DFW1", "availableQty": 5},
+  {"itemId": "I-100", "sellerId": "SUPERMART", "fcId": "EWR1", "availableQty": 3},
+  {"itemId": "I-100", "sellerId": "SUPERMART", "fcId": "LAX1", "availableQty": 2},
+  {"itemId": "I-100", "sellerId": "S-2002",    "fcId": "LAX1", "availableQty": 6},
+
+  {"itemId": "I-200", "sellerId": "SUPERMART", "fcId": "DFW1", "availableQty": 50},
+  {"itemId": "I-200", "sellerId": "SUPERMART", "fcId": "HOU1", "availableQty": 20},
+  {"itemId": "I-200", "sellerId": "SUPERMART", "fcId": "EWR1", "availableQty": 40},
+  {"itemId": "I-200", "sellerId": "SUPERMART", "fcId": "ORD1", "availableQty": 15},
+  {"itemId": "I-200", "sellerId": "SUPERMART", "fcId": "LAX1", "availableQty": 30},
+  {"itemId": "I-200", "sellerId": "S-1001",    "fcId": "DFW1", "availableQty": 12},
+  {"itemId": "I-200", "sellerId": "S-1001",    "fcId": "EWR1", "availableQty": 0},
+
+  {"itemId": "I-300", "sellerId": "SUPERMART", "fcId": "DFW1", "availableQty": 200},
+  {"itemId": "I-300", "sellerId": "SUPERMART", "fcId": "HOU1", "availableQty": 100},
+  {"itemId": "I-300", "sellerId": "SUPERMART", "fcId": "EWR1", "availableQty": 150},
+  {"itemId": "I-300", "sellerId": "SUPERMART", "fcId": "ORD1", "availableQty": 80},
+
+  {"itemId": "I-400", "sellerId": "SUPERMART", "fcId": "DFW1", "availableQty": 30},
+  {"itemId": "I-400", "sellerId": "SUPERMART", "fcId": "EWR1", "availableQty": 25},
+
+  {"itemId": "I-500", "sellerId": "SUPERMART", "fcId": "DFW1", "availableQty": 10},
+  {"itemId": "I-500", "sellerId": "SUPERMART", "fcId": "EWR1", "availableQty": 10},
+  {"itemId": "I-500", "sellerId": "SUPERMART", "fcId": "LAX1", "availableQty": 10},
+
+  {"itemId": "I-600", "sellerId": "SUPERMART", "fcId": "DFW1", "availableQty": 4}
+]

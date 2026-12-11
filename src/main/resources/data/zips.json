@@ -1,0 +1,18 @@
+[
+  {"zip": "75201", "city": "Dallas",        "state": "TX", "lat": 32.7876, "lon": -96.7994,  "timezone": "America/Chicago"},
+  {"zip": "75034", "city": "Frisco",        "state": "TX", "lat": 33.1507, "lon": -96.8236,  "timezone": "America/Chicago"},
+  {"zip": "76102", "city": "Fort Worth",    "state": "TX", "lat": 32.7555, "lon": -97.3308,  "timezone": "America/Chicago"},
+  {"zip": "78701", "city": "Austin",        "state": "TX", "lat": 30.2711, "lon": -97.7437,  "timezone": "America/Chicago"},
+  {"zip": "77002", "city": "Houston",       "state": "TX", "lat": 29.7569, "lon": -95.3657,  "timezone": "America/Chicago"},
+  {"zip": "10001", "city": "New York",      "state": "NY", "lat": 40.7506, "lon": -73.9972,  "timezone": "America/New_York"},
+  {"zip": "11201", "city": "Brooklyn",      "state": "NY", "lat": 40.6943, "lon": -73.9903,  "timezone": "America/New_York"},
+  {"zip": "07102", "city": "Newark",        "state": "NJ", "lat": 40.7357, "lon": -74.1724,  "timezone": "America/New_York"},
+  {"zip": "19103", "city": "Philadelphia",  "state": "PA", "lat": 39.9529, "lon": -75.1745,  "timezone": "America/New_York"},
+  {"zip": "33131", "city": "Miami",         "state": "FL", "lat": 25.7663, "lon": -80.1917,  "timezone": "America/New_York"},
+  {"zip": "60601", "city": "Chicago",       "state": "IL", "lat": 41.8858, "lon": -87.6181,  "timezone": "America/Chicago"},
+  {"zip": "90012", "city": "Los Angeles",   "state": "CA", "lat": 34.0614, "lon": -118.2385, "timezone": "America/Los_Angeles"},
+  {"zip": "92101", "city": "San Diego",     "state": "CA", "lat": 32.7194, "lon": -117.1628, "timezone": "America/Los_Angeles"},
+  {"zip": "94103", "city": "San Francisco", "state": "CA", "lat": 37.7725, "lon": -122.4147, "timezone": "America/Los_Angeles"},
+  {"zip": "98101", "city": "Seattle",       "state": "WA", "lat": 47.6114, "lon": -122.3305, "timezone": "America/Los_Angeles"},
+  {"zip": "59001", "city": "Absarokee",     "state": "MT", "lat": 45.5205, "lon": -109.4429, "timezone": "America/Denver"}
+]
